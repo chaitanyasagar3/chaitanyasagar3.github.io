@@ -1,0 +1,11 @@
+# Orca per-repo config. Runs for every new worktree Orca creates from this repo.
+scripts:
+  setup: |
+    npm ci --no-audit --no-fund
+setupAgentStartupPolicy: wait-for-setup
+defaultTabs:
+  - title: Claude
+  - title: Dev server
+    command: npm start
+  - title: Git
+    command: git status --short
