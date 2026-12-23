@@ -9,7 +9,7 @@ import projImg6 from "../assets/img/proj-img6.jpg";
 import wikiproj from "../assets/img/wikidump.jpg";
 import ocr_proj from "../assets/img/ocr_proj1.png";
 import ocr_proj2 from "../assets/img/ocr_img2.png";
-import protfolio from "../assets/img/protfolio.png";
+import protfolio from "../assets/img/protfolio.webp";
 import colorSharp2 from "../assets/img/color-sharp2.png";
 import 'animate.css';
 import TrackVisibility from 'react-on-screen';
@@ -28,6 +28,7 @@ export const Projects = () => {
           title: "Portfolio Website",
           description: "React, Node.js, Animate.CSS, React-BootStrap, Mailchimp",
           imgUrl: protfolio,
+          imgProps: { loading: "lazy", width: 1281, height: 696 },
           url: "https://github.com/chaitanyasagar3/Portfolio-Website",
         },
         {
